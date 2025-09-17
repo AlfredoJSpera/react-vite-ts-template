@@ -143,6 +143,11 @@ This project includes `src/pages/SlugExample.tsx` as an example route that demon
 
 For more information, see [the API reference of react-route-dom](https://reactrouter.com/api/hooks/useParams#useparams).
 
+## TODO
+- [ ] Improve config script
+- [ ] i18
+- [ ] Electron
+
 ## License
 
 This template is provided as-is under the [MIT license](LICENSE). Feel free to fork it and customize it for your projects.
